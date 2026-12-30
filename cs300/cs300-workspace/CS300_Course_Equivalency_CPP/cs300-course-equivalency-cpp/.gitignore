@@ -1,0 +1,10 @@
+build/
+build-*/
+*.exe
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.dylib
+my_transfer_plan.csv
